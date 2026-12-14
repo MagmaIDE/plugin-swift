@@ -1,0 +1,3 @@
+# Tree-sitter grammar source for swift
+repo = "https://github.com/alex-pinkus/tree-sitter-swift"
+rev = "9e3b87f66f1fd2f3b931376fd3723ab788e337c3"
