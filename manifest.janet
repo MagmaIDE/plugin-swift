@@ -11,7 +11,6 @@
    :entry "main.janet"
    :languages ["swift"]
    :extensions {"swift" ["swift"]}
-   :lsp {"swift" {:markers ["Package.swift"] :single-file true}}
    :toolchain {:id "swift.package"
                :language "swift"
                :detect ["Package.swift"]

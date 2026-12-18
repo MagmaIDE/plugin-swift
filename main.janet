@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "swift" "treesitter")
-(semantic/register-provider "swift" "lsp")
-
 (when-let [dir (dyn :magma/plugin-dir)]
   (dofile (string dir "/task_parser.janet")))
 
@@ -19,8 +17,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "swift" {:command "swift-format" :args @["--mode" "stdin"]})
 
 # ── Test detection (XCTest / Swift Testing) & run-gutter ─────────────────────
 
@@ -73,3 +69,5 @@
 (keymap/set "g t" "lsp-type-definition" :swift-mode)
 (keymap/set "g i" "lsp-implementation" :swift-mode)
 (keymap/set "space c t" "swift-run-test-at-cursor" :swift-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
